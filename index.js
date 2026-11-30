@@ -1,4 +1,4 @@
-const urlBackend = "http://localhost:3000";
+const urlBackend = "https://musicasbackend-bpwbhvl0z-maria-isabella-sousa-araujos-projects.vercel.app";
 
 const listaMusicas = document.getElementById("listaMusicas");
 
