@@ -1,18 +1,13 @@
-
 const urlBackend = "http://localhost:3000";
 
-// Pegue a section da lista pelo ID
 const listaMusicas = document.getElementById("listaMusicas");
-
 
 async function buscarMusicas() {
     try {
         const resposta = await fetch(urlBackend);
         const musicas = await resposta.json();
 
-        
         listaMusicas.innerHTML = "";
-
 
         musicas.forEach((musica) => {
             listaMusicas.innerHTML += `
@@ -31,6 +26,5 @@ async function buscarMusicas() {
         console.error("Erro ao buscar as músicas:", erro);
     }
 }
-
 
 buscarMusicas();
