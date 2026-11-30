@@ -1,4 +1,4 @@
-const urlBackend = "https://musicasbackend-bpwbhvl0z-maria-isabella-sousa-araujos-projects.vercel.app";
+const urlBackend = "https://musicasbackend-tau.vercel.app";
 
 const inputTitulo = document.getElementById("titulo")
 const inputArtista = document.getElementById("artista")
